@@ -50,3 +50,5 @@ $RECYCLE.BIN/
 # ---------------------------
 # Temp / output
 # ------------------
+# Environment / secrets
+.env
