@@ -1,0 +1,52 @@
+# ---------------------------
+# Python / Jupyter
+# ---------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# ---------------------------
+# IDE / Editor
+# ---------------------------
+.vscode/
+.vscode/extensions/
+.spyder-py3/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln
+*.pyproj
+
+# ---------------------------
+# Node / JS
+# ---------------------------
+node_modules/
+
+# ---------------------------
+# Environment / Conda
+# ---------------------------
+.env
+.tf_env/
+.conda/
+.anaconda/
+.condarc
+
+# ---------------------------
+# System / Windows
+# ---------------------------
+Desktop/
+Documents/
+Downloads/
+AppData/
+NTUSER.DAT*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ---------------------------
+# Temp / output
+# ------------------
